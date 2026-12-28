@@ -4,5 +4,5 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-base32 = "0.5.1"
+base32 = "1.0.0"
 clap = { version = "4.6.1", features = ["derive"] }
